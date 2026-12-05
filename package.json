@@ -1,0 +1,21 @@
+{
+  "name": "correctrustcolors",
+  "displayName": "CorrectRustColors",
+  "description": "Correct Rust color theme for VS code",
+  "version": "1.0.0",
+  "engines": {
+    "vscode": "^1.146.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Correct Rust Colors",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Correct Rust Colors-color-theme.json"
+      }
+    ]
+  }
+}
